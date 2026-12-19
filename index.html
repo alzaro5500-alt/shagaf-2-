@@ -3,12 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>💄AURA Cosmetics 💄</title>
   <meta name="description" content="AURA Cosmetics للعطور ومستحضرات التجميل">
+
+  <link rel="preload" as="image" href="aura-cosmetics-fast.webp">
+
   <style>
     * {
       box-sizing: border-box;
     }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -20,11 +25,13 @@
       justify-content: center;
       padding: 20px;
     }
+
     .container {
       width: 100%;
       max-width: 430px;
       text-align: center;
     }
+
     .hero {
       width: 100%;
       height: 290px;
@@ -32,26 +39,31 @@
       border-radius: 16px;
       margin-bottom: 25px;
     }
+
     .hero img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: top;
     }
+
     h1 {
       font-size: 30px;
       margin: 15px 0 8px;
     }
+
     .english {
       color: #c5a477;
       letter-spacing: 5px;
       font-size: 16px;
     }
+
     p {
       color: #ccc;
       line-height: 1.8;
       margin: 20px 0 25px;
     }
+
     .whatsapp {
       display: block;
       background: #20c768;
@@ -63,34 +75,41 @@
       font-weight: bold;
       transition: 0.2s;
     }
+
     .whatsapp:hover {
       background: #159e50;
     }
+
     footer {
       margin-top: 28px;
       color: #777;
       font-size: 12px;
     }
   </style>
+
   <!-- TikTok Pixel Code Start -->
   <script>
     !function (w, d, t) {
       w.TiktokAnalyticsObject = t;
       var ttq = w[t] = w[t] || [];
+
       ttq.methods = [
         "page", "track", "identify", "instances", "debug",
         "on", "off", "once", "ready", "alias", "group",
         "enableCookie", "disableCookie", "holdConsent",
         "revokeConsent", "grantConsent"
       ];
+
       ttq.setAndDefer = function (t, e) {
         t[e] = function () {
           t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
         };
       };
+
       for (var i = 0; i < ttq.methods.length; i++) {
         ttq.setAndDefer(ttq, ttq.methods[i]);
       }
+
       ttq.instance = function (t) {
         for (
           var e = ttq._i[t] || [],
@@ -102,9 +121,11 @@
         }
         return e;
       };
+
       ttq.load = function (e, n) {
         var r = "https://analytics.tiktok.com/i18n/pixel/events.js";
         var o = n && n.partner;
+
         ttq._i = ttq._i || {};
         ttq._i[e] = [];
         ttq._i[e]._u = r;
@@ -112,30 +133,49 @@
         ttq._t[e] = +new Date;
         ttq._o = ttq._o || {};
         ttq._o[e] = n || {};
+
         var s = document.createElement("script");
         s.type = "text/javascript";
         s.async = true;
         s.src = r + "?sdkid=" + e + "&lib=" + t;
+
         var firstScript = document.getElementsByTagName("script")[0];
         firstScript.parentNode.insertBefore(s, firstScript);
       };
+
       ttq.load('DC8OP6RC77UE3V3AIT90');
       ttq.page();
+
     }(window, document, 'ttq');
   </script>
   <!-- TikTok Pixel Code End -->
+
 </head>
+
 <body>
+
   <main class="container">
+
     <div class="hero">
-      <img src="hero.jpg" alt="💄AURA Cosmetics 💄">
+      <img
+        src="aura-cosmetics-fast.webp"
+        alt="AURA Cosmetics"
+        width="1536"
+        height="1024"
+        fetchpriority="high"
+        decoding="async"
+      >
     </div>
+
     <h1>💄AURA Cosmetics 💄</h1>
+
     <div class="english">AURA COSMETICS</div>
+
     <p>
       عالم العطور ومستحضرات التجميل<br>
       Perfumes & Cosmetics
     </p>
+
     <a
       class="whatsapp"
       id="whatsappButton"
@@ -145,21 +185,28 @@
     >
       تواصل معنا عبر واتساب
     </a>
+
     <footer>AURA COSMETICS ©️ 2026</footer>
+
   </main>
+
   <!-- TikTok Tracking Events -->
   <script>
+
     // 1. مشاهدة محتوى الصفحة
     ttq.track('ViewContent', {
       content_id: 'aura-landing',
       content_type: 'product'
     });
+
     // 2. قياس سرعة تحميل الصفحة
     window.addEventListener('load', function () {
       setTimeout(function () {
         var nav = performance.getEntriesByType('navigation')[0];
+
         if (nav && nav.loadEventEnd > 0) {
           var loadTime = Math.round(nav.loadEventEnd);
+
           ttq.track('PageLoadTime', {
             content_id: 'landing',
             value: loadTime,
@@ -168,23 +215,31 @@
         }
       }, 0);
     });
+
     // 3. تسجيل الوصول إلى 50% من الصفحة
     var scrollTracked = false;
+
     window.addEventListener('scroll', function () {
       if (scrollTracked) return;
+
       var scrollable =
         document.documentElement.scrollHeight - window.innerHeight;
+
       if (scrollable <= 0) return;
+
       var percentage =
         (window.scrollY / scrollable) * 100;
+
       if (percentage >= 50) {
         scrollTracked = true;
+
         ttq.track('ScrollDepth50', {
           content_id: 'aura-landing',
           percentage: 50
         });
       }
     }, { passive: true });
+
     // 4. تسجيل البقاء 30 ثانية
     setTimeout(function () {
       if (document.visibilityState === 'visible') {
@@ -194,19 +249,26 @@
         });
       }
     }, 30000);
+
     // 5. تسجيل الضغط على زر واتساب والتواصل
     var whatsappButton =
       document.getElementById('whatsappButton');
+
     whatsappButton.addEventListener('click', function () {
+
       ttq.track('ClickButton', {
         content_id: 'aura-whatsapp',
         button_name: 'WhatsApp'
       });
+
       ttq.track('Contact', {
         content_id: 'aura-whatsapp',
         contact_method: 'WhatsApp'
       });
+
     });
+
   </script>
+
 </body>
 </html>
